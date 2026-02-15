@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@test.com",
+    "address": "123 Maple St, Springfield, IL",
+    "phone": "555-1234"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bobe@test.com",
+    "address": "456 Oak St, Springfield, IL",
+    "phone": "555-1234"
+  },
+  {
+    "id": 3,
+    "name": "Charlie Brown",
+    "email": "charlie@test.com",
+    "address": "123 Main St, Omah, NE",
+    "phone": "555-1234"
+  },
+  {
+    "id": 4,
+    "name": "Wale",
+    "email": "wale@yahoo.com",
+    "address": "561 Childs Drive Milton ",
+    "phone": "647447824"
+  },
+  {
+    "id": 5,
+    "name": "Fareed",
+    "email": "f@yahoo.com",
+    "address": "561 Child's drive",
+    "phone": "437-443-3456"
+  },
+  {
+    "id": 6,
+    "name": "Filza",
+    "email": "filza@yahoo.com",
+    "address": "561 Childs Street",
+    "phone": "123 Childs Dr"
+  },
+  {
+    "id": 7,
+    "name": "Ibukun",
+    "email": "ibukun.okafor@gmail.com",
+    "address": "742 Regent Street, Toronto, ON",
+    "phone": "647-521-8934"
+  },
+  {
+    "id": 8,
+    "name": "Eve Moore",
+    "email": "eve.moore@test.com",
+    "address": "597 Oak St, Seattle",
+    "phone": "443-766-1765"
+  },
+  {
+    "id": 9,
+    "name": "Opeyemi",
+    "email": "ope@trial.com",
+    "address": "United Kingdom",
+    "phone": "889-234-4566"
+  },
+  {
+    "id": 10,
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "address": "123 Maple Dr, Springfield, IL 62701",
+    "phone": "217-555-1234"
+  }
+]
